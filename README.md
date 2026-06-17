@@ -237,19 +237,9 @@ Focus areas: robotics, autonomous systems, motion planning, perception, reinforc
 ### SRM Institute of Science and Technology — Chennai, India
 
 **B.Tech. Mechatronics Engineering**
-CGPA: **8.14 / 10**
 
 ---
 
-## 📌 Featured Projects
-
-### 🧢 Adidas T-Shirt Price Scraper
-
-**Repository:** [adidas-tshirt-price-scraper](https://github.com/duggimanideep2k/Price_Scraper-)
-
-Python and Selenium scraper that collects Adidas Originals T-shirt prices from multiple Indian e-commerce websites including Amazon, Myntra, Nykaa, AJIO, and Adidas India, then exports the results to a clean CSV file.
-
----
 
 ## 📫 Connect With Me
 
