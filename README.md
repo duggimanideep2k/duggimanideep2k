@@ -1,162 +1,260 @@
-# 👋 Hey, I'm Mani (Manideep Duggi)
+# 👋 Hey, I'm Mani — Manideep Duggi
 
-**Robotics & Mechatronics Engineer** · Embedded Systems · IoT · Automation  
+**Robotics and Mechatronics Engineer** · Embedded Systems · IoT · Automation · Computer Vision
 
-Currently pursuing my **M.S. in Mechatronics, Robotics & Automation at Worcester Polytechnic Institute (WPI), USA** (expected May 2026).  
-I design and deploy real-world robotic systems spanning **autonomous mobile robots, robotic arms, telepresence robots, and industrial automation**, with experience from startups and research labs.
+I recently completed my **M.S. in Robotics Engineering from Worcester Polytechnic Institute (WPI), USA**.
+I design, build, test, and deploy real-world robotic systems across **autonomous mobile robots, robotic arms, assistive robots, telepresence robots, embedded hardware, and industrial automation**.
+
+My work focuses on the intersection of **robotics software, hardware-software integration, perception, navigation, embedded systems, field validation, and human-robot interaction**.
 
 ---
 
 ## ℹ️ Quick Facts
 
-- 🔭 **I’m currently working on:**  
-  Multi-robot assistive systems (Pepper for voice interaction + Hello Robot Stretch 3 for navigation & grasping), Einstein Vision–style perception, and vision-based grasping for everyday objects (chips packets, Pringles, bottles).
+* 🔭 **I’m currently working on:**
+  Multi-robot assistive systems using **Pepper** for voice interaction and **Hello Robot Stretch 3** for navigation, grasping, and handover tasks.
 
-- 🌱 **I’m currently learning:**  
-  Deep Reinforcement Learning, advanced motion planning, large-scale perception pipelines, and better ways to evaluate Human–Robot Interaction for dementia care.
+* 📄 **Recent publication:**
+  My research paper, **“Socially Mediated State Externalization in Multi-Robot Assistive Systems,”** was accepted at **IROS 2026**.
 
-- 👯 **I’m looking to collaborate on:**  
-  Open-source robotics projects (ROS2, Stretch 3, Pepper, Franka), HRI for elder-care, and tools/curricula for teaching kids Python and robotics.
+* 🌱 **I’m currently improving:**
+  Embedded firmware, C/C++, HIL-style testing, motion planning, perception pipelines, deep reinforcement learning, and system validation for real-world robotics.
 
-- 🤔 **I’m looking for help with:**  
-  Getting more real-world deployment opportunities and user studies for assistive/telepresence robots in clinics, homes, and senior-care facilities.
+* 👯 **I’m looking to collaborate on:**
+  Open-source robotics projects involving **ROS2, Stretch 3, Pepper, Franka, AMRs, perception, assistive robotics, and robotics education**.
 
-- 💬 **Ask me about:**  
-  ROS2, Nav2, Hello Robot Stretch 3, Pepper, object detection with YOLOv8, basic deep RL, computer vision, and how to get started in robotics as a student.
+* 💬 **Ask me about:**
+  ROS2, Nav2, AMRs, Hello Robot Stretch 3, Pepper, YOLOv8, computer vision, embedded hardware, automation, and robotics project development.
 
-- 📫 **How to reach me:**  
-  `duggimanideep.dm@gmail.com` and LinkedIn (link in profile).
+* 📫 **How to reach me:**
+  `duggimanideep.dm@gmail.com`
+  [LinkedIn](https://www.linkedin.com/in/manideep-duggi-851314224/)
 
-- 😄 **Pronouns:**  
+* 😄 **Pronouns:**
   he/him
 
-- ⚡ **Fun fact:**  
-  During COVID, I built a telepresence robot so my family could “attend” events and move around remotely from home.
+* ⚡ **Fun fact:**
+  During COVID, I built a telepresence robot so my family could remotely attend events and move around from home.
 
 ---
 
-## 🚀 What I'm working on
+## 🚀 What I'm Working On
 
-- 🤝 Multi-robot systems – Pepper for voice interaction, Stretch 3 for navigation & grasping  
-- 🧃 Object detection for everyday items (chips packets, Pringles, bottles) using **YOLOv8**  
-- 🎮 Deep RL experiments (Atari + robotic manipulation in simulators like Genesis / Isaac)  
-- 🧠 Human–Robot Interaction & dementia care – using Pepper & Stretch3 for elderly support  
-- 👦 Teaching **Python & robotics basics** to kids under the “Zero to AI” brand
+* 🤝 **Multi-Robot Assistive Systems**
+  Pepper for voice interaction and social communication, Stretch 3 for navigation, object pickup, grasping, and handover.
+
+* 🧃 **Vision-Based Object Detection and Grasping**
+  Detecting everyday objects such as chips packets, Pringles, bottles, and household items using **YOLOv8** and RGB-D perception.
+
+* 🧠 **Human-Robot Interaction for Assistive Care**
+  Designing robot communication and task-state feedback systems for elderly care, dementia care, and assistive environments.
+
+* 🎮 **Deep Reinforcement Learning**
+  Experiments with Atari environments and robotic manipulation tasks using simulation platforms such as Genesis and Isaac Sim.
+
+* 👦 **Zero to AI**
+  Teaching Python, robotics, and AI basics to kids through beginner-friendly projects and practical learning.
 
 ---
 
 ## 💼 Professional Experience
 
-### Robotics & Automation Engineer – Virya Autonomous Technologies Pvt. Ltd. (Startup)  
-**Bangalore, India – 1 year 2 months**
+### Robotics and Automation Systems Engineer
 
-- Developed and deployed **AMR10**, an Autonomous Mobile Robot for industrial automation.  
-- Demonstrated solutions to **20+ industrial clients**, gathering requirements and pain points.  
-- Implemented autonomous vehicle solutions, including a **Bangalore airport buggy** that reduced manual labor and improved operational efficiency.  
-- Collaborated with cross-functional teams to refine features and ensure smooth commissioning.  
-- Trained junior engineers and standardized documentation for scalable deployment.
+**Virya Autonomous Technologies Pvt. Ltd. — Bengaluru, India**
 
----
-
-### Trainee Automation Engineer – Tranqvolt Robotics & Automation Pvt. Ltd. (Startup)  
-**Hyderabad, India – 5 months**
-
-- Developed and deployed **PLC-based automation** for manufacturing lines.  
-- Programmed PLCs to reduce manual intervention and improve reliability in industrial processes.  
-- Led semi-skilled electricians and mechanical workers during on-site execution.  
-- Monitored production workflows and identified opportunities for efficiency gains.
+* Developed, tested, and supported deployment of **autonomous mobile robot systems** for industrial automation.
+* Worked on AMR field deployment, robot behavior validation, sensor integration, localization issues, navigation failures, and root-cause debugging.
+* Supported real-world deployments across warehouse and industrial environments using **LiDAR, IMU, encoders, depth sensors, logs, and telemetry**.
+* Collaborated with hardware, software, electrical, operations, and customer-facing teams to improve system reliability and deployment readiness.
 
 ---
 
-### Robotics & Automation Trainee – Festo India Pvt. Ltd.  
-**Bangalore, India – 2 months**
+### Engineer — Smart Solutions R&D
 
-- Hands-on work with **pneumatics, electro-pneumatics, and hydraulics** in industrial control.  
-- Assisted in designing and implementing automation solutions for real-world processes.
+**Maini Materials Movement Pvt. Ltd. — Bengaluru, India**
+
+* Engineered AMR and smart material-handling solutions by translating customer workflows, safety needs, robot routes, maps, and facility constraints into deployment-ready plans.
+* Conducted **20+ industrial site assessments** to understand automation feasibility, material movement workflows, layout constraints, and operational risks.
+* Supported system integration, field testing, commissioning, and customer handover for AMR and industrial automation products.
 
 ---
 
-## 🧪 Selected Robotics & Vision Projects
+### Automation Engineer Trainee
 
-### Einstein Vision – A Safer Autonomy
-- Tesla-inspired visualization system to improve human–robot interaction through intuitive 2D/3D views of sensor data.  
-- Implemented lane detection, vehicle/pedestrian identification, traffic light recognition, and collision prediction.  
-- Combined traditional CV with deep learning (**Mask R-CNN, YOLOv8x, MiDaS**) to convert 2D detections into 3D world coordinates.
+**Tranqvolt Robotics and Festo — Hyderabad, India**
 
-### Decentralized Multi-Robot Coordination – RVO vs. PMP Benchmarking
-- Benchmarked **Reciprocal Velocity Obstacles (RVO)** vs **Predictive Motion Planning (PMP)** for decentralized multi-robot navigation.  
-- Simulated dynamic environments in **ROS + Gazebo** and compared safety and efficiency metrics.
+* Built PLC-based automation systems, control panels, PCB layouts, and electro-pneumatic solutions for production-line applications.
+* Interfaced **Raspberry Pi, Arduino Uno, ESP32, motor drivers, ultrasonic sensors, IR sensors, PIR sensors, touch sensors, and basic I/O devices** for automation prototypes.
+* Interpreted electrical schematics, wiring diagrams, panel layouts, and I/O connections during installation, testing, debugging, and commissioning.
 
-### Panorama Stitching & Camera Calibration
-- Implemented feature detection, matching, and **RANSAC** for robust homography estimation and panorama stitching.  
-- Built a camera calibration pipeline (intrinsics/extrinsics) and an AR demo that projects 3D virtual objects into the scene.
+---
 
-### Robotics ARM Control & Franka SmartControl
-- Implemented forward and inverse kinematics for a **6-DOF robotic arm** using ROS2 + Python.  
-- Designed a **gesture-based control system** for the Franka Emika robot and compared it to manual control workflows.
+## 🧪 Selected Robotics and Vision Projects
 
-### Autonomous Telepresence Robot (Hobby Project)
-- Built a telepresence robot during the COVID-19 era to enable family members to **attend events remotely**.  
-- Integrated video conferencing, teleoperation, and basic navigation for seamless participation.
+### Einstein Vision — 2D-to-3D Scene Understanding Dashboard
 
-### Fertilizer Bags Monitoring System (Hobby Project)
-- Used computer vision to **count fertilizer bags** exiting a store in real time.  
-- Eliminated the need for manual counting and dedicated staff while reducing human errors.
+* Built a Tesla-inspired perception and visualization system to improve scene understanding using 2D and 3D sensor information.
+* Used **YOLOv8, Mask R-CNN, MiDaS, OpenCV, and camera intrinsics** to estimate object detections, segmentation masks, depth cues, and approximate 3D scene structure.
+* Developed a real-time dashboard to visualize detected objects, confidence scores, depth estimates, and perception outputs for debugging and monitoring.
+
+---
+
+### Multi-Robot Assistive System — Pepper + Stretch 3
+
+* Developed a multi-robot assistive workflow using **Pepper** for user interaction and **Hello Robot Stretch 3** for navigation, object pickup, and handover.
+* Integrated ROS2 navigation, RGB-D perception, object detection, visual servoing, task-state tracking, and user feedback.
+* Improved task awareness and system transparency through social robot-based task-state communication.
+
+---
+
+### Decentralized Multi-Robot Coordination — RVO vs. PMP Benchmarking
+
+* Benchmarked **Reciprocal Velocity Obstacles (RVO)** and **Predictive Motion Planning (PMP)** for decentralized multi-robot navigation.
+* Simulated dynamic environments and compared safety, collision avoidance, path efficiency, and navigation behavior.
+
+---
+
+### Panorama Stitching and Camera Calibration
+
+* Implemented feature detection, descriptor matching, homography estimation, and **RANSAC** for panorama stitching.
+* Built a camera calibration pipeline using intrinsic and extrinsic parameters and developed an AR-style demo for projecting 3D virtual objects into real scenes.
+
+---
+
+### Robotic Arm Control and Franka SmartControl
+
+* Implemented forward and inverse kinematics for robotic arm control using ROS2 and Python.
+* Designed gesture-based control workflows for Franka Emika Panda and compared manual control with shared/autonomous control strategies.
+
+---
+
+### Autonomous Telepresence Robot
+
+* Built a telepresence robot during the COVID-19 period to allow family members to attend events remotely.
+* Integrated video conferencing, teleoperation, and basic navigation for remote interaction.
+
+---
+
+### Fertilizer Bags Monitoring System
+
+* Developed a computer vision system to count fertilizer bags exiting a store in real time.
+* Reduced manual counting effort and improved monitoring accuracy for small business operations.
+
+---
+
+## 📄 Publication
+
+### Socially Mediated State Externalization in Multi-Robot Assistive Systems
+
+**Accepted — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS 2026)**
+
+* Research focused on improving transparency, trust, and user awareness in assistive multi-robot systems.
+* Explored how social robot-based task-state communication can help users better understand what a robot system is doing during assistive tasks.
 
 ---
 
 ## 🛠 Tech I Use
 
-**Robotics & Middleware**  
-- ROS / ROS2 (Nav2, AMCL), Autonomous Mobile Robots, Robotic Arms  
-- Hello Robot Stretch 3, Pepper, Franka Panda, Open Manipulator-X  
+### Robotics and Middleware
 
-**Programming & ML**  
-- Python (NumPy, PyTorch), C, C++, Linux  
-- Machine Learning & Deep Learning (Mask R-CNN, YOLOv8x, MiDaS)  
+* ROS, ROS2, Nav2, AMCL, TF2
+* Autonomous Mobile Robots
+* Hello Robot Stretch 3
+* Pepper Robot
+* Franka Panda
+* Open Manipulator-X
 
-**Computer Vision & AI**  
-- OpenCV, image processing, homography estimation, RANSAC, camera calibration  
-- ForceSight, 2D–3D perception pipelines  
+### Programming and Embedded Systems
 
-**Automation & Embedded**  
-- PLC programming (RSLogix 500, Controllino), LabVIEW  
-- Arduino, Raspberry Pi, NodeMCU, IoT integration  
-- Pneumatics, electro-pneumatics, hydraulics  
+* Python
+* C
+* C++
+* Linux
+* Bash
+* Git and GitHub
+* Docker
+* Arduino Uno
+* Raspberry Pi
+* ESP32
+* NodeMCU
+* Motor Drivers
+* GPIO, PWM, UART, I2C, SPI
 
-**Tools**  
-- Git/GitHub, Slack, documentation tools  
-- Simulation tools (Isaac Sim, Gazebo)  
-- AutoCAD, Proteus  
+### Sensors and Perception
+
+* LiDAR
+* RGB-D Cameras
+* IMU
+* Encoders
+* Ultrasonic Sensors
+* IR Sensors
+* PIR Sensors
+* Touch Sensors
+* OpenCV
+* YOLOv8
+* Mask R-CNN
+* MiDaS
+
+### Automation and Controls
+
+* PLC Programming
+* RSLogix 500
+* Controllino
+* LabVIEW
+* Pneumatics
+* Electro-Pneumatics
+* Hydraulics
+* Control Panels
+* PCB Design Exposure
+* Electrical Schematics
+
+### Simulation and AI
+
+* Gazebo
+* Isaac Sim
+* MATLAB
+* Simulink
+* Genesis
+* PyTorch
+* Deep Reinforcement Learning
+* Motion Planning
+* Computer Vision
 
 ---
 
 ## 🎓 Education
 
-**M.S. Mechatronics, Robotics & Automation – Worcester Polytechnic Institute (WPI), USA**  
-*Expected May 2026*  
-- Focus: advanced robotics, autonomous systems, motion planning, perception, RL, and CV.  
-- Research Assistant under Prof. Fiona, working on dementia and elderly-care projects using **Pepper and Stretch3**.
+### Worcester Polytechnic Institute — Worcester, MA, USA
 
-**B.Tech. Mechatronics – SRM Institute of Science and Technology, Chennai, India**  
-- CGPA: **8.14 / 10**
+**M.S. Robotics Engineering**
+Completed: **May 2026**
+
+Focus areas: robotics, autonomous systems, motion planning, perception, reinforcement learning, computer vision, embedded systems, and human-robot interaction.
 
 ---
 
-## 📌 Featured Projects (GitHub)
+### SRM Institute of Science and Technology — Chennai, India
 
-### 🧢 Adidas T-Shirt Price Scraper  
-**Repo:** [`adidas-tshirt-price-scraper`](https://github.com/duggimanideep2k/Price_Scraper-)  
-Python + Selenium scraper that collects Adidas Originals T-shirt prices from multiple Indian e-commerce sites (Amazon, Myntra, Nykaa, AJIO, Adidas India) and exports them to a clean CSV.
+**B.Tech. Mechatronics Engineering**
+CGPA: **8.14 / 10**
 
-
-> 💡 More repos coming soon: Stretch 3 + Pepper voice pipeline, YOLOv8 snack detector, RL experiments
 ---
 
-## 📫 How to Reach Me
+## 📌 Featured Projects
 
-- 📍 Worcester, MA, USA  
-- ✉️ Email: `duggimanideep.dm@gmail.com`  
-- 🔗 LinkedIn: *https://www.linkedin.com/in/manideep-duggi-851314224/?originalSubdomain=in*  
+### 🧢 Adidas T-Shirt Price Scraper
 
-If you’re into robotics, ML, industrial automation, or assistive tech, feel free to connect or open an issue on any repo!
+**Repository:** [adidas-tshirt-price-scraper](https://github.com/duggimanideep2k/Price_Scraper-)
+
+Python and Selenium scraper that collects Adidas Originals T-shirt prices from multiple Indian e-commerce websites including Amazon, Myntra, Nykaa, AJIO, and Adidas India, then exports the results to a clean CSV file.
+
+---
+
+## 📫 Connect With Me
+
+* 📍 USA
+* ✉️ Email: `duggimanideep.dm@gmail.com`
+* 🔗 LinkedIn: [linkedin.com/in/manideep-duggi-851314224](https://www.linkedin.com/in/manideep-duggi-851314224/)
+
+I’m interested in robotics, embedded systems, automation, computer vision, assistive technology, and real-world autonomous system deployment. Feel free to connect, collaborate, or explore my repositories.
